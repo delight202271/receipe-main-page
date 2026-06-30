@@ -1,0 +1,167 @@
+/* .young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+/* .outfit-<uniquifier> {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+  --white: hsl(0, 0%, 100%);
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--stone-100);
+  padding: 40px 0;
+  color: var(--stone-900);
+  font-size: 16px;
+}
+
+img {
+  width: 100%;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+ul li {
+  /* padding-left: 20px; */
+  list-style-position: inside;
+}
+
+ol li {
+  /* padding-left: 10px; */
+  list-style-position: inside;
+}
+
+li::marker {
+  color: var(--brown-800);
+}
+
+span {
+  font-weight: 600;
+}
+
+h2 {
+  font-family: 'Young Serif', serif;
+  color: var(--brown-800);
+}
+
+.container {
+  background-color: var(--white);
+  width: 60%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.image {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.head h1 {
+  font-family: 'Young Serif', serif;
+}
+
+.preparation ul,
+.ingredients ul,
+.instructions ol {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ingredients h2,
+.instructions h2,
+.nutrition h2 {
+  margin-bottom: 10px;
+}
+
+.preparation {
+  background-color: var(--rose-50);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.preparation h3 {
+  color: var(--rose-800);
+  margin-bottom: 10px;
+}
+
+.ingredients,
+.instructions {
+  border-bottom: 0.2px solid var(--stone-900);
+  padding-bottom: 30px;
+}
+
+.nutrition {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.table-row {
+  display: flex;
+  border-bottom: 0.1px solid var(--stone-900);
+  padding-bottom: 10px;
+}
+
+.table-row p {
+  width: 50%;
+}
+
+.amount {
+  color: var(--brown-800);
+  font-weight: 600;
+}
+
+@media (max-width: 430px) {
+  body {
+    padding: 0;
+  }
+
+  .container {
+    width: 100%;
+    border-radius: 0;
+    padding: 0 30px;
+  }
+
+  img {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+     object-fit: cover; 
+  }
+}
+
